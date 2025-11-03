@@ -1,0 +1,4 @@
+# Inside the git ignore we add node modules we don't want an add a node_modules and .env file in the git repository .
+
+ /node_modules
+.env
